@@ -1,48 +1,57 @@
 # GlamGlow Beauty
 
-A modern React + Vite web application for a beauty and cosmetics e-commerce platform.
+A modern beauty and cosmetics e-commerce frontend built with React and Vite.
+
+**Jawad Ul Bahar | Full-Stack AI Developer | Python • React • AI Automation | SQL & MongoDB**
 
 ## Features
 
-- **Responsive Design** - Works seamlessly on all devices
-- **Fast Performance** - Built with Vite and optimized with SWC compiler
-- **Component-Based** - Modular React components for maintainability
-- **Modern Tooling** - ESLint configuration for code quality
+- Hero section and product cards
+- Component-based layout (Navbar, Hero, Cards, Footer, Home layout)
+- Responsive design for desktop, tablet, and mobile
+- Fast Vite + SWC build tooling
+- Netlify-ready (`netlify.toml` included)
 
-## Available Scripts
+## Tech Stack
 
-- `npm run dev` - Start the development server
-- `npm run build` - Create an optimized production build
-- `npm run lint` - Run ESLint to check code quality
-- `npm run preview` - Preview the production build locally
+- React `^19.2.0` and React DOM `^19.2.0`
+- Vite `^7.3.1` with `@vitejs/plugin-react-swc` `^4.2.2`
+- ESLint `^9.39.1`
+- CSS3 (responsive layouts)
 
-## Project Structure
+## How to Run
 
+### Prerequisites (exact versions)
+
+- Node.js `20.19+` or `22.12+` (required by Vite 7) — https://nodejs.org/
+- npm (bundled with Node.js)
+- Git — https://git-scm.com/
+
+### Windows (easiest)
+
+Double-click `run.bat` in the project root. It installs dependencies on first run and starts the dev server.
+
+### Manual
+
+```bash
+npm install
+npm run dev
 ```
-src/
-├── component/         # React components
-│   ├── Navbar.jsx    # Navigation bar
-│   ├── Hero.jsx      # Hero section
-│   ├── Cards.jsx     # Product cards
-│   ├── Footer.jsx    # Footer
-│   └── layout/
-│       └── Home.jsx  # Main layout
-├── App.jsx           # Root component
-├── main.jsx          # Application entry point
-├── App.css           # App styles
-└── index.css         # Global styles
+
+Then open the URL Vite prints (usually http://localhost:5173/).
+
+### Production build
+
+```bash
+npm run build
+npm run preview
 ```
 
-## Getting Started
+## Notes
 
-1. Clone the repository
-2. Install dependencies: `npm install`
-3. Start development server: `npm run dev`
-4. Build for production: `npm run build`
+Frontend showcase/demo only: there is no backend, checkout, payment, or user account system in this repository.
 
-## Technologies Used
+---
 
-- **React 19** - JavaScript library for building user interfaces
-- **Vite 7** - Next generation frontend build tool
-- **SWC** - Fast JavaScript/TypeScript compiler
-- **ESLint** - JavaScript linter for code quality
+Jawad Ul Bahar | Full-Stack AI Developer | Python • React • AI Automation | SQL & MongoDB  
+GitHub: https://github.com/Jawad-Ul-Bahar
